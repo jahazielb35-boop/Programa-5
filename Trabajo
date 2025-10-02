@@ -1,0 +1,22 @@
+dp = {
+    "nombre": "Brian Jahaziel",
+    "matricula": "241690348-8",
+    "edad": 16,
+    "peso": 66,
+    "telefono": "311 282 64 85",
+    "domicilio": "Ampliación Paraíso, Chalchiuhtlicue 43",
+    "carrera": "Ciencia de Datos e Inteligencia Artificial"
+}
+print("Datos Iniciales")
+print(f"Peso Inicial: {dp['peso']} kg")
+dp["peso"] = 67 
+print("Acceso a Elementos")
+mb = dp["matricula"]
+print(f"La matrícula es: {mb}")
+print(f"Nombre: {dp['nombre']}")
+print(f"Edad: {dp['edad']} años")
+print(f"Teléfono: {dp['telefono']}")
+print(f"Carrera: {dp['carrera']}")
+print(f"Peso nuevo: {dp['peso']} kg")
+for clave, valor in dp.items():
+    print(f"{clave.title()}: {valor}")
